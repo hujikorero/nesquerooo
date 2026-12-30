@@ -25,5 +25,5 @@ $telegram_accounts = [
 
 ];
 
-$webhook_url = 'https://banescoenlineas.onrender.com/approve.php';  //reemplaza [LINK_AQUI] por el link, con todo y corchetes.
+$webhook_url = 'https://banescoenlinea.up.railway.app/approve.php';  //reemplaza [LINK_AQUI] por el link, con todo y corchetes.
 ?>
